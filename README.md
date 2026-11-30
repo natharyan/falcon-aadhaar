@@ -3,6 +3,7 @@ Privacy-Preserving Age Proofs for Aadhaar Using Falcon
 We retrofit Aadhaar QR codes with post-quantum <a href="https://falcon-sign.info/falcon.pdf" target="_blank">Falcon signatures</a> and construct a privacy-preserving age proof using incrementally verifiable computation (IVC). Our primary contributions include Falcon verification as an incremental computation, compatible with standard implementations and creating privacy-preserving age proofs on Aadhaar QR codes using Falcon signatues. We haved developed R1CS circuits using Bellpepper for Falcon signature proof of possession (PoP) and age threshold checks on Aadhaar QR data with Falcon signatures in place of RSA signatures and combined them with <a href="https://eprint.iacr.org/2021/370.pdf" target="_blank">Nova</a> folding for efficient proof generation.
 
 > [!WARNING]
+> This README file is outdated.
 > This code has not been audited. Use with care.
 
 
